@@ -4,9 +4,9 @@
   <listeners>
     <!-- You can add listeners here if needed -->
   </listeners>
-  <test name="GoogleImagesTests">
+  <test name="Shohoz Air Ticket Pricing Comparison">
     <classes>
-      <class name="com.example.tests.GoogleImagesTest"/>
+      <class name="com.example.tests.AirTicketSelectionTest"/>
     </classes>
   </test>
 </suite>
