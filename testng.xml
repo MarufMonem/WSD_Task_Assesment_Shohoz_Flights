@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="GoogleImagesSuite" verbose="1" parallel="false">
+  <listeners>
+    <!-- You can add listeners here if needed -->
+  </listeners>
+  <test name="GoogleImagesTests">
+    <classes>
+      <class name="com.example.tests.GoogleImagesTest"/>
+    </classes>
+  </test>
+</suite>
